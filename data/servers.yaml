@@ -477,6 +477,15 @@ servidores:
     exige_chave: sim
     registro_oficial: nao
 
+  - nome: pixkit
+    repo: victorvlr/pixkit
+    url: https://github.com/victorvlr/pixkit
+    descricao: Gera, interpreta e valida Pix Copia e Cola localmente (CLI, biblioteca, MCP e skill). Sem chave; pacote ainda não está no npm, instale via GitHub.
+    categoria: pagamentos
+    pacote: git
+    exige_chave: nao
+    registro_oficial: nao
+
   - nome: banco-mcp
     repo: douglac/banco-mcp
     url: https://github.com/douglac/banco-mcp
