@@ -1,10 +1,10 @@
 # awesome-mcp-brasil
 
-[![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) ![entradas](https://img.shields.io/badge/entradas-87-blue?style=flat-square) ![no registro oficial](https://img.shields.io/badge/no_registro_oficial-13-blue?style=flat-square) ![sem chave](https://img.shields.io/badge/sem_chave-38-brightgreen?style=flat-square) [![verificação semanal](https://img.shields.io/github/actions/workflow/status/daniel-filius/awesome-mcp-brasil/verify.yml?style=flat-square&label=verifica%C3%A7%C3%A3o%20semanal)](https://github.com/daniel-filius/awesome-mcp-brasil/actions/workflows/verify.yml) [![stars](https://img.shields.io/github/stars/daniel-filius/awesome-mcp-brasil?style=flat-square)](https://github.com/daniel-filius/awesome-mcp-brasil/stargazers)
+[![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) ![entradas](https://img.shields.io/badge/entradas-88-blue?style=flat-square) ![no registro oficial](https://img.shields.io/badge/no_registro_oficial-13-blue?style=flat-square) ![sem chave](https://img.shields.io/badge/sem_chave-39-brightgreen?style=flat-square) [![verificação semanal](https://img.shields.io/github/actions/workflow/status/daniel-filius/awesome-mcp-brasil/verify.yml?style=flat-square&label=verifica%C3%A7%C3%A3o%20semanal)](https://github.com/daniel-filius/awesome-mcp-brasil/actions/workflows/verify.yml) [![stars](https://img.shields.io/github/stars/daniel-filius/awesome-mcp-brasil?style=flat-square)](https://github.com/daniel-filius/awesome-mcp-brasil/stargazers)
 
 Lista **curada e auto-verificada** de servidores MCP (Model Context Protocol) e skills de agente **brasileiros** — dados públicos, fiscal, jurídico, SaaS BR, Pix, eleições — para usar no Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI ou qualquer cliente MCP. Cada entrada mostra stars e último commit (ao vivo), tipo de pacote, se **exige conta/chave** e se está no [registro oficial do MCP](https://registry.modelcontextprotocol.io). Uma GitHub Action roda toda semana, checa link morto e repositório arquivado e abre um PR com a tabela regenerada — o hub não fica com link quebrado.
 
-> Fonte única: [`data/servers.yaml`](data/servers.yaml) · README gerado em 2026-10-05 por `scripts/build_readme.py`. **Não edite o README à mão** — edite o YAML ou [abra uma issue](https://github.com/daniel-filius/awesome-mcp-brasil/issues/new?template=adicionar-servidor.yml).
+> Fonte única: [`data/servers.yaml`](data/servers.yaml) · README gerado em 2026-12-01 por `scripts/build_readme.py`. **Não edite o README à mão** — edite o YAML ou [abra uma issue](https://github.com/daniel-filius/awesome-mcp-brasil/issues/new?template=adicionar-servidor.yml).
 
 ## Sumário
 
@@ -12,7 +12,7 @@ Lista **curada e auto-verificada** de servidores MCP (Model Context Protocol) e 
 - [Fiscal / Tributário](#fiscal--tributário) (7)
 - [Jurídico / Legislativo](#jurídico--legislativo) (13)
 - [Comércio & SaaS BR](#comércio--saas-br) (17)
-- [Pagamentos (Pix)](#pagamentos-pix) (8)
+- [Pagamentos (Pix)](#pagamentos-pix) (9)
 - [Eleições / Governo](#eleições--governo) (7)
 - [Skills & prompts BR](#skills--prompts-br) (5)
 - [Guias em português](#guias-em-português) (6)
@@ -133,6 +133,7 @@ _Pix, boleto, Open Finance, gateways e bancos brasileiros._
 | [mercadopago-mcp-server (oficial)](https://github.com/mercadolibre/mercadopago-mcp-server) | Servidor MCP oficial do Mercado Pago para integrar pagamentos (Pix, cartão, boleto) via agentes. | ![stars](https://img.shields.io/github/stars/mercadolibre/mercadopago-mcp-server?style=flat-square&label=%E2%98%85) | ![último commit](https://img.shields.io/github/last-commit/mercadolibre/mercadopago-mcp-server?style=flat-square&label=commit) | ![remoto](https://img.shields.io/badge/remoto-0F766E?style=flat-square) | ![chave: sim](https://img.shields.io/badge/chave-sim-orange?style=flat-square) | ![registro: não](https://img.shields.io/badge/registro-não-lightgrey?style=flat-square) |
 | [pagarme-mcp (financeiro)](https://github.com/fabianoomura/pagarme-mcp) | Financeiro Pagar.me v5 + Shopify — recebíveis, conciliação, fluxo de caixa e antecipações. | ![stars](https://img.shields.io/github/stars/fabianoomura/pagarme-mcp?style=flat-square&label=%E2%98%85) | ![último commit](https://img.shields.io/github/last-commit/fabianoomura/pagarme-mcp?style=flat-square&label=commit) | ![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=pypi&logoColor=white) | ![chave: sim](https://img.shields.io/badge/chave-sim-orange?style=flat-square) | ![registro: não](https://img.shields.io/badge/registro-não-lightgrey?style=flat-square) |
 | [pagarme-mcp (mcp-dir)](https://github.com/mcp-dir/pagarme-mcp) | Gateway Pagar.me (Stone) — pedidos, cobranças (cartão, Pix, boleto), clientes, planos e assinaturas. | ![stars](https://img.shields.io/github/stars/mcp-dir/pagarme-mcp?style=flat-square&label=%E2%98%85) | ![último commit](https://img.shields.io/github/last-commit/mcp-dir/pagarme-mcp?style=flat-square&label=commit) | ![remoto](https://img.shields.io/badge/remoto-0F766E?style=flat-square) | ![chave: sim](https://img.shields.io/badge/chave-sim-orange?style=flat-square) | ![registro: não](https://img.shields.io/badge/registro-não-lightgrey?style=flat-square) |
+| [pixkit](https://github.com/victorvlr/pixkit) | Gera, interpreta e valida Pix Copia e Cola localmente (CLI, biblioteca, MCP e skill). Sem chave; pacote ainda não está no npm, instale via GitHub. | ![stars](https://img.shields.io/github/stars/victorvlr/pixkit?style=flat-square&label=%E2%98%85) | ![último commit](https://img.shields.io/github/last-commit/victorvlr/pixkit?style=flat-square&label=commit) | ![só git](https://img.shields.io/badge/só_git-6E7781?style=flat-square&logo=git&logoColor=white) | ![chave: não](https://img.shields.io/badge/chave-não-brightgreen?style=flat-square) | ![registro: não](https://img.shields.io/badge/registro-não-lightgrey?style=flat-square) |
 
 ## Eleições / Governo
 
