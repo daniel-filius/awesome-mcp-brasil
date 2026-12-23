@@ -457,6 +457,16 @@ servidores:
     exige_chave: sim
     registro_oficial: nao
 
+  - nome: martllm
+    repo: AL-Global-Org/martllm
+    url: https://martllm.com/docs/mcp
+    descricao: Servidor MCP hospedado e API compatível com OpenAI para 340+ modelos de imagem, vídeo, música, voz e texto; lê link de produto ou loja e devolve ficha estruturada (nome, preço, descrição, até 12 fotos), com quote antes da chamada e teto de custo. Pago, sem camada grátis.
+    categoria: comercio-saas
+    pacote: remoto
+    exige_chave: sim
+    registro_oficial: sim
+    registro_nome: com.martllm/mcp
+
   # ───────────────────────── Pagamentos (Pix) ─────────────────────────
   - nome: mcp-dev-latam
     repo: codespar/mcp-dev-latam

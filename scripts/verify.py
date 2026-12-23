@@ -77,7 +77,7 @@ def github_info(repo: str) -> dict:
 
 
 def registry_listed(registro_nome: str, repo_url: str | None) -> bool | None:
-    termo = registro_nome.split("/")[-1]
+    termo = registro_nome if "/" in registro_nome else registro_nome
     q = urllib.parse.quote(termo)
     code, body = fetch(f"https://registry.modelcontextprotocol.io/v0/servers?search={q}&limit=50")
     if code != 200:
